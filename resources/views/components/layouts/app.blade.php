@@ -18,7 +18,7 @@
                 </a>
                 <span class="flex items-baseline pt-1 pl-2 text-sm text-gray-400 font-extralight">
                     <p>(<a href="https://tallstack.dev" target="_blank" rel="noopener noreferrer"
-                            class="hover:underline">TALL Stack</a> Version, new branch edition)
+                            class="hover:underline">TALL Stack</a> Version, new branch edition v2)
                     </p>
                 </span>
             </div>
